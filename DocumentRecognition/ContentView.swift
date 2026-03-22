@@ -13,7 +13,7 @@ struct ContentView: View {
             // Using the native SwiftUI Image initializer is safer
             NavigationLink(destination: DocumentView()) {
                 VStack {
-                    Image("letter")
+                    Image("spider-man_headline")
                         .resizable()
                         .scaledToFit()
                         .frame(maxHeight: 900) // Optional: give it a defined size

@@ -22,7 +22,7 @@ struct DocumentView: View {
         }
         .task {
             // 1. Load the image from the Asset Catalog
-            guard let uiImage = UIImage(named: "letter"),
+            guard let uiImage = UIImage(named: "spider-man_headline"),
                   let cgImage = uiImage.cgImage else {
                 textFound = "Image not found in Assets."
                 return
